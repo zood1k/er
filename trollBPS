@@ -1,0 +1,48 @@
+local Library = loadstring(game:HttpGet("https://raw.githubusercontent.com/Robojini/Tuturial_UI_Library/main/UI_Template_1"))()
+local Window = Library.CreateLib("mx hub oh yes again me", "RJTheme3")
+local Tab = Window:NewTab("you evil")
+local Section = Tab:NewSection("you really want this?...")
+Section:NewButton("instant trolling", "ButtonInfo", function()
+_G.auto = true
+
+while _G.auto do
+game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(-78.2601929, 146.499817, -81.09935, -0.999982357, 0.0015448099, -0.00573654426, 1.18422931e-05, 0.966117144, 0.258104026, 0.00594089506, 0.258099407, -0.966100097)
+
+
+wait(0.3)
+game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(-45.6606674, 146.105118, -80.9601898, -0.999689102, 0.00459327316, -0.0245066043, -1.06306985e-09, 0.982884645, 0.184222117, 0.0249333475, 0.184164852, -0.982579052)
+
+
+wait(0.25)
+game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(-34.2864189, 146.64299, -82.5844727, -0.999138296, -0.00305992924, -0.0413918309, -3.80067339e-10, 0.997278631, -0.0737247318, 0.0415047817, -0.0736612007, -0.996419251)
+
+
+wait(0.15)
+game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(-24.6313972, 146.640137, -82.3137207, -0.999952137, -0.000264210132, -0.00977986213, 7.25919672e-11, 0.999635279, -0.0270058867, 0.00978343002, -0.027004594, -0.999587417)
+
+
+wait(0.05)
+end
+end)
+Section:NewButton("stop trolling(if you want)", "ButtonInfo", function()
+_G.auto = false
+
+while _G.auto do
+game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(-78.2601929, 146.499817, -81.09935, -0.999982357, 0.0015448099, -0.00573654426, 1.18422931e-05, 0.966117144, 0.258104026, 0.00594089506, 0.258099407, -0.966100097)
+
+
+wait(0.3)
+game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(-45.6606674, 146.105118, -80.9601898, -0.999689102, 0.00459327316, -0.0245066043, -1.06306985e-09, 0.982884645, 0.184222117, 0.0249333475, 0.184164852, -0.982579052)
+
+
+wait(0.25)
+game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(-34.2864189, 146.64299, -82.5844727, -0.999138296, -0.00305992924, -0.0413918309, -3.80067339e-10, 0.997278631, -0.0737247318, 0.0415047817, -0.0736612007, -0.996419251)
+
+
+wait(0.15)
+game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(-24.6313972, 146.640137, -82.3137207, -0.999952137, -0.000264210132, -0.00977986213, 7.25919672e-11, 0.999635279, -0.0270058867, 0.00978343002, -0.027004594, -0.999587417)
+
+
+wait(0.05)
+end
+end)
